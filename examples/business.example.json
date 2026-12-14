@@ -1,0 +1,25 @@
+{
+  "name": "Harbour Sound & Light",
+  "owner": "Jo Example",
+  "phone": "+27 00 000 0000",
+  "email": "bookings@harbour-sound.example",
+  "tax_number": "",
+  "logo": "",
+  "currency": "R",
+  "deposit_percent": 50,
+  "balance_due_days_before_event": 7,
+  "order_number_format": "INV/{year}/{seq:04d}",
+  "colours": {
+    "ink": "#111827",
+    "accent": "#9CA3AF",
+    "dark_accent": "#374151",
+    "paper": "#F3F4F6"
+  },
+  "bank": {
+    "bank_name": "Example Bank",
+    "account_name": "Harbour Sound & Light",
+    "account_number": "000000000",
+    "branch_code": "000000"
+  },
+  "terms": "A {deposit_percent}% deposit confirms the booking. The balance is due {balance_due_days_before_event} days before the event. Use the invoice number as your payment reference."
+}

@@ -1,0 +1,12 @@
+{
+  "sequence": 12,
+  "date": "2026-12-14",
+  "client": "Fernwood Events (fictional)",
+  "event": {"name": "Year-end function", "venue": "Riverside Hall", "date": "2027-01-08"},
+  "items": [
+    {"description": "PA system, 2 tops and 1 sub", "qty": 1, "unit_price": 2500},
+    {"description": "Party lighting", "qty": 1, "unit_price": 800},
+    {"description": "On-site technician (per event)", "qty": 1, "unit_price": 1200},
+    {"description": "Delivery and collection", "qty": 1, "unit_price": 900}
+  ]
+}

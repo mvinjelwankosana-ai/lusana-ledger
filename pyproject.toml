@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lusana-ledger"
+version = "0.1.0"
+description = "Branded event invoices and friendly deposit reminders, drafted for your approval."
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Nkosana Mvinjelwa"}]
+requires-python = ">=3.10"
+dependencies = ["reportlab>=4"]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[project.scripts]
+ledger-invoice = "lusana_ledger.invoice:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
